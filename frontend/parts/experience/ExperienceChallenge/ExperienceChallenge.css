@@ -1,0 +1,203 @@
+.file-input-hidden {
+    display: none;
+}
+
+.deliverable-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.deliverable-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    background: white;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.deliverable-item:hover {
+    box-shadow: 0 4px 8px rgba(99, 102, 241, 0.15);
+    transform: translateY(-2px);
+}
+
+.deliverable-sprint {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.deliverable-format {
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.deliverable-instructions {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-top: 0.25rem;
+}
+
+.deliverable-submit {
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.deliverable-submit .prompt-icon-btn {
+    position: relative;
+    opacity: 1;
+    visibility: visible;
+    display: inline-flex !important;
+    color: var(--text-secondary);
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.deliverable-submit .prompt-icon-btn svg {
+    width: 30px;
+    height: 30px;
+}
+
+.deliverable-submit .prompt-icon-btn:hover {
+    background: var(--primary-glow);
+    transform: scale(1.1);
+    color: var(--accent-color);
+}
+
+.btn-submit-deliverable {
+    background: linear-gradient(135deg, #0ea5e9, #8b5cf6);
+    color: white;
+    padding: 0.625rem 1.25rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(139, 92, 246, 0.2);
+}
+
+.btn-submit-deliverable:hover {
+    background: linear-gradient(135deg, #0284c7, #7c3aed);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.btn-submit-deliverable:active {
+    transform: translateY(0);
+}
+
+.btn-submit-deliverable svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Modal de Resultado do Arquivo */
+.file-result-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-result-modal-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+.file-result-modal-content {
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 0;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+    overflow: hidden;
+}
+
+.file-result-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    background-color: #6366f1;
+    color: #ffffff;
+}
+
+.file-result-modal-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.btn-close-file-modal {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+.btn-close-file-modal:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.file-result-modal-body {
+    padding: 1.5rem;
+    color: #374151;
+    line-height: 1.7;
+    font-size: 0.95rem;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.file-result-modal-body pre {
+    background-color: #f3f4f6;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.file-result-modal-body p {
+    margin: 0;
+}

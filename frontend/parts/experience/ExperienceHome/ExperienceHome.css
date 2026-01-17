@@ -1,0 +1,834 @@
+/* ============================================
+   EXPERIENCE HOME - Container Principal
+   ============================================ */
+.experience-home-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    padding: 0;
+}
+
+.experience-home-section {
+    width: 100%;
+    padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+/* ============================================
+   SEÇÃO 1: Hero - Nome do Módulo
+   ============================================ */
+.experience-home-hero {
+    background: linear-gradient(135deg, 
+        rgba(139, 92, 246, 0.08) 0%, 
+        rgba(14, 165, 233, 0.08) 50%,
+        rgba(236, 72, 153, 0.05) 100%);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.experience-home-hero-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #8b5cf6 0%, #0ea5e9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+/* ============================================
+   SEÇÃO 2: Descrição/Summary
+   ============================================ */
+.experience-home-summary {
+    background: var(--card-background);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.experience-home-summary-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(14, 165, 233, 0.1));
+    border-radius: var(--radius-md);
+    padding: 10px;
+}
+
+.experience-home-summary-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--accent-color);
+}
+
+.experience-home-summary-text {
+    flex: 1;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin: 0;
+    text-align: justify;
+}
+
+/* ============================================
+   SEÇÃO 3: Desafio do Módulo
+   ============================================ */
+.experience-home-challenge {
+    background: linear-gradient(135deg, 
+        rgba(236, 72, 153, 0.08) 0%, 
+        rgba(139, 92, 246, 0.08) 100%);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-xl) var(--spacing-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.experience-home-challenge:hover {
+    background: linear-gradient(135deg, 
+        rgba(236, 72, 153, 0.12) 0%, 
+        rgba(139, 92, 246, 0.12) 100%);
+    transform: translateY(-2px);
+}
+
+.experience-home-challenge-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(139, 92, 246, 0.15));
+    border-radius: var(--radius-md);
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.experience-home-challenge:hover .experience-home-challenge-icon {
+    background: linear-gradient(135deg, rgba(236, 72, 153, 0.25), rgba(139, 92, 246, 0.25));
+    transform: scale(1.05);
+}
+
+.experience-home-challenge-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #ec4899;
+}
+
+.experience-home-challenge-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.experience-home-challenge-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.experience-home-challenge-description {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+    margin: 0;
+    text-align: justify;
+}
+
+.experience-home-challenge-action {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-xs);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.experience-home-challenge:hover .experience-home-challenge-action {
+    opacity: 1;
+}
+
+.experience-home-challenge-action-icon {
+    display: flex;
+    align-items: center;
+}
+
+.experience-home-challenge-action-icon svg {
+    width: 16px;
+    height: 16px;
+    stroke: var(--accent-color);
+}
+
+.experience-home-challenge-action-text {
+    font-size: 0.8rem;
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+/* ============================================
+   SEÇÃO 4: Mídia (Infográfico e Podcast)
+   ============================================ */
+.experience-home-media {
+    background: var(--glass-background);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.experience-home-section-header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.experience-home-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.experience-home-section-icon {
+    display: flex;
+    align-items: center;
+}
+
+.experience-home-section-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent-color);
+}
+
+.experience-home-media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+@media (max-width: 700px) {
+    .experience-home-media-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.experience-home-media-card {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 180px;
+}
+
+.experience-home-media-empty {
+    background: var(--card-background);
+    border: 2px dashed var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-xl);
+}
+
+.experience-home-media-empty:hover {
+    border-color: var(--accent-color);
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(14, 165, 233, 0.05));
+    transform: translateY(-4px);
+}
+
+.experience-home-media-icon {
+    width: 60px;
+    height: 60px;
+    opacity: 0.4;
+    transition: all 0.3s ease;
+}
+
+.experience-home-media-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--text-secondary);
+}
+
+.experience-home-media-empty:hover .experience-home-media-icon {
+    opacity: 0.8;
+}
+
+.experience-home-media-empty:hover .experience-home-media-icon svg {
+    stroke: var(--accent-color);
+}
+
+.experience-home-media-label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.experience-home-media-status {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.experience-home-media-action {
+    margin-top: var(--spacing-sm);
+    font-size: 0.75rem;
+    color: var(--accent-color);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.experience-home-media-empty:hover .experience-home-media-action {
+    opacity: 1;
+}
+
+/* Media Card Filled (com conteúdo) */
+.experience-home-media-filled {
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+}
+
+.experience-home-media-filled:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-light);
+}
+
+.experience-home-media-preview {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--glass-background);
+}
+
+.experience-home-media-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.experience-home-media-filled:hover .experience-home-media-preview img {
+    transform: scale(1.05);
+}
+
+.experience-home-media-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: var(--spacing-md);
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.experience-home-media-overlay .experience-home-media-label {
+    color: white;
+    font-size: 0.9rem;
+}
+
+.experience-home-media-view {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.8);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.experience-home-media-filled:hover .experience-home-media-view {
+    opacity: 1;
+}
+
+/* Podcast Card */
+.experience-home-podcast {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    gap: var(--spacing-sm);
+    background: linear-gradient(135deg, 
+        rgba(139, 92, 246, 0.1) 0%, 
+        rgba(236, 72, 153, 0.1) 100%);
+    min-height: 180px;
+}
+
+.experience-home-podcast-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(236, 72, 153, 0.15));
+    border-radius: var(--radius-md);
+}
+
+.experience-home-podcast-visual-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.experience-home-podcast-visual-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: white;
+}
+
+.experience-home-podcast-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.experience-home-podcast-status {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+.experience-home-podcast-wave {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    height: 50px;
+    margin: var(--spacing-md) 0;
+}
+
+.experience-home-wave-bar {
+    width: 6px;
+    background: linear-gradient(180deg, #8b5cf6, #ec4899);
+    border-radius: 3px;
+    animation: experience-home-wave 1s ease-in-out infinite;
+}
+
+.experience-home-wave-bar:nth-child(1) { height: 20px; animation-delay: 0s; }
+.experience-home-wave-bar:nth-child(2) { height: 35px; animation-delay: 0.1s; }
+.experience-home-wave-bar:nth-child(3) { height: 25px; animation-delay: 0.2s; }
+.experience-home-wave-bar:nth-child(4) { height: 40px; animation-delay: 0.3s; }
+.experience-home-wave-bar:nth-child(5) { height: 30px; animation-delay: 0.4s; }
+.experience-home-wave-bar:nth-child(6) { height: 45px; animation-delay: 0.5s; }
+.experience-home-wave-bar:nth-child(7) { height: 20px; animation-delay: 0.6s; }
+.experience-home-wave-bar:nth-child(8) { height: 35px; animation-delay: 0.7s; }
+
+@keyframes experience-home-wave {
+    0%, 100% { transform: scaleY(0.5); }
+    50% { transform: scaleY(1); }
+}
+
+.experience-home-podcast .experience-home-media-overlay {
+    position: relative;
+    background: none;
+    padding: 0;
+    align-items: center;
+}
+
+/* Podcast Player */
+.experience-home-podcast-player {
+    width: 100%;
+}
+
+.experience-home-audio {
+    width: 100%;
+    height: 36px;
+    border-radius: var(--radius-sm);
+}
+
+.experience-home-audio::-webkit-media-controls-panel {
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.experience-home-podcast-link {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--accent-color);
+    cursor: pointer;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    transition: all 0.2s ease;
+}
+
+.experience-home-podcast-link:hover {
+    background: rgba(139, 92, 246, 0.1);
+    color: var(--accent-light);
+}
+
+/* ============================================
+   SEÇÃO 5: Indicadores Interativos
+   ============================================ */
+.experience-home-interactive {
+    background: linear-gradient(180deg, var(--glass-background) 0%, var(--card-background) 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.experience-home-interactive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 600px) {
+    .experience-home-interactive-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.experience-home-interactive-card {
+    position: relative;
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    animation: experience-home-fadeInUp 0.5s ease-out backwards;
+}
+
+@keyframes experience-home-fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.experience-home-interactive-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.experience-home-interactive-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-light);
+    box-shadow: var(--shadow-lg);
+}
+
+.experience-home-interactive-card:hover::before {
+    transform: scaleX(1);
+}
+
+.experience-home-interactive-card.unavailable {
+    opacity: 0.6;
+}
+
+.experience-home-interactive-card.unavailable:hover {
+    opacity: 1;
+}
+
+.experience-home-interactive-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.experience-home-interactive-card:hover .experience-home-interactive-glow {
+    opacity: 1;
+}
+
+.experience-home-interactive-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto var(--spacing-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(236, 72, 153, 0.1));
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+}
+
+.experience-home-interactive-icon svg {
+    width: 28px;
+    height: 28px;
+    stroke: var(--accent-color);
+    transition: all 0.3s ease;
+}
+
+.experience-home-interactive-card:hover .experience-home-interactive-icon {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    transform: scale(1.1);
+}
+
+.experience-home-interactive-card:hover .experience-home-interactive-icon svg {
+    stroke: white;
+}
+
+.experience-home-interactive-content {
+    position: relative;
+    z-index: 1;
+}
+
+.experience-home-interactive-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.experience-home-interactive-number {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.1;
+}
+
+/* ============================================
+   SEÇÃO 6: Indicadores do Módulo
+   ============================================ */
+.experience-home-stats {
+    background: var(--card-background);
+}
+
+.experience-home-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 800px) {
+    .experience-home-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .experience-home-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.experience-home-stat-card {
+    position: relative;
+    background: var(--glass-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    animation: experience-home-fadeInUp 0.5s ease-out backwards;
+}
+
+.experience-home-stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-primary);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.experience-home-stat-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-light);
+    box-shadow: var(--shadow-lg);
+}
+
+.experience-home-stat-card:hover::before {
+    transform: scaleX(1);
+}
+
+.experience-home-stat-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.15) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.experience-home-stat-card:hover .experience-home-stat-glow {
+    opacity: 1;
+}
+
+.experience-home-stat-icon {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto var(--spacing-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(139, 92, 246, 0.1));
+    border-radius: var(--radius-md);
+    transition: all 0.3s ease;
+}
+
+.experience-home-stat-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.experience-home-stat-card:hover .experience-home-stat-icon {
+    background: var(--gradient-primary);
+    transform: scale(1.1);
+}
+
+.experience-home-stat-card:hover .experience-home-stat-icon svg {
+    stroke: white;
+}
+
+.experience-home-stat-content {
+    position: relative;
+    z-index: 1;
+}
+
+.experience-home-stat-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.experience-home-stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.1;
+}
+
+/* ============================================
+   Estilos Originais Mantidos
+   ============================================ */
+.generate {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #0ea5e9, #8b5cf6);
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    font-size: 13px;
+}
+
+.generate:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+}
+
+.generate-icon {
+    display: flex;
+    align-items: center;
+}
+
+.generate-icon svg {
+    stroke: white;
+    width: 16px;
+    height: 16px;
+}
+
+.generate-label {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.dynamic-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.dynamic-empty-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    opacity: 0.3;
+}
+
+.dynamic-empty-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.dynamic-empty h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.dynamic-empty p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.dynamic-media {
+    padding: 20px;
+}
+
+.dynamic-content {
+    padding: 10px;
+}

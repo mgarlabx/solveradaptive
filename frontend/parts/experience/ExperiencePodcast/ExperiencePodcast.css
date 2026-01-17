@@ -1,0 +1,27 @@
+.podcast-audio {
+    width: 100%;
+}
+
+.podcast-transcript {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--background-secondary);
+    border-radius: 8px;
+    height: calc(100vh - 400px);
+    min-height: 300px;
+    max-height: 600px;
+}
+
+.podcast-transcript-title {
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.podcast-text {
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-y: auto;
+    flex: 1;
+}

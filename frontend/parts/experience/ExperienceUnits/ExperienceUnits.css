@@ -1,0 +1,63 @@
+.unit-more-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    background: #f0f0f0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    font-size: 13px;
+}
+
+.unit-more-toggle:hover {
+    background: #e0e0e0;
+}
+
+.unit-more-toggle.expanded .more-toggle-icon {
+    transform: rotate(180deg);
+}
+
+.more-toggle-icon {
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.more-toggle-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.more-toggle-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+}
+
+.unit-more-content {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 6px;
+    background: #f8f9fa;
+    border-left: 3px solid #8b5cf6;
+    font-size: 70%;
+    padding-left: 40px;
+    margin: 8px 0;
+}
+
+.unit-more-content ul, ol {
+    margin-left: 20px;
+    font-size: 110%;
+    margin-bottom: 12px;
+}
+
+.unit-more-content h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 12px;
+    color: black !important;
+}
+.unit-more-content p {
+    margin-bottom: 12px;
+}

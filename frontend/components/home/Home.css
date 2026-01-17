@@ -1,0 +1,254 @@
+/* ============================================
+   HOME CONTAINER
+   ============================================ */
+
+#home-curriculum,
+#home-experience {
+    position: relative;
+    z-index: 1;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+#home-curriculum:not(:empty),
+#home-experience:not(:empty) {
+    padding: var(--spacing-lg);
+    background: var(--glass-background);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    margin-bottom: var(--spacing-lg);
+}
+
+#home-curriculum:not(:empty):last-child,
+#home-experience:not(:empty):last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   HOME SECTIONS
+   ============================================ */
+
+#home-sections {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-xl) 0;
+}
+
+/* ============================================
+   SECTION CARDS
+   ============================================ */
+
+.home-section-card {
+    width: 100%;
+    max-width: 600px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-2xl);
+    background: var(--home-card-background);
+    backdrop-filter: blur(20px);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    transition: all var(--transition-slow);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Card pseudo-elements */
+.home-section-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-normal);
+}
+
+.home-section-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 50%, var(--primary-glow), transparent 70%);
+    opacity: 0;
+    transition: opacity var(--transition-normal);
+    pointer-events: none;
+}
+
+/* Card hover states */
+.home-section-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+    border-color: var(--border-glow);
+}
+
+.home-section-card:hover::before {
+    transform: scaleX(1);
+}
+
+.home-section-card:hover::after {
+    opacity: 1;
+}
+
+.home-section-card:active {
+    transform: translateY(-4px) scale(1.01);
+}
+
+/* ============================================
+   CARD COMPONENTS
+   ============================================ */
+
+/* Card Icon */
+.home-card-icon {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+    background: var(--gradient-surface);
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-normal);
+    position: relative;
+    z-index: 1;
+}
+
+.home-card-icon svg {
+    width: 64px;
+    height: 64px;
+    color: var(--primary-color);
+    transition: transform var(--transition-normal);
+}
+
+.home-section-card:hover .home-card-icon {
+    transform: scale(1.1);
+    box-shadow: var(--shadow-md);
+    animation: icon-pulse 2s infinite;
+}
+
+.home-section-card:hover .home-card-icon svg {
+    transform: scale(1.05);
+}
+
+/* Card Content */
+.home-card-content {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+.home-card-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.home-card-content p {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Card Arrow */
+.home-card-arrow {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--glass-background);
+    border: 1px solid var(--border-color);
+    transition: all var(--transition-normal);
+    position: relative;
+    z-index: 1;
+}
+
+.home-card-arrow svg {
+    width: 20px;
+    height: 20px;
+    color: var(--text-muted);
+    transition: all var(--transition-normal);
+}
+
+.home-section-card:hover .home-card-arrow {
+    background: var(--gradient-primary);
+    border-color: transparent;
+    transform: translateX(4px);
+}
+
+.home-section-card:hover .home-card-arrow svg {
+    color: white;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes icon-pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 var(--primary-glow);
+    }
+    50% {
+        box-shadow: 0 0 20px 10px transparent;
+    }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+    #home-container {
+        padding: var(--spacing-md);
+        border-radius: var(--radius-lg);
+        margin: var(--spacing-sm) auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-section-card {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--spacing-lg);
+        height: auto;
+        min-height: 180px;
+    }
+
+    .home-card-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .home-card-content p {
+        font-size: 1rem;
+    }
+
+    .home-card-icon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .home-card-icon svg {
+        width: 56px;
+        height: 56px;
+    }
+
+    .home-card-arrow {
+        display: none;
+    }
+}

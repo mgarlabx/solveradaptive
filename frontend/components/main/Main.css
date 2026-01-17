@@ -1,0 +1,59 @@
+/* ============================================
+   MAIN CONTAINER
+   ============================================ */
+
+main.container {
+    flex: 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.95) 100%);
+}
+
+#main-container {
+    min-height: 0;
+    padding: var(--spacing-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative corner accents */
+#main-container::before,
+#main-container::after {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+#main-container::before {
+    top: -60px;
+    right: -60px;
+    background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
+}
+
+#main-container::after {
+    bottom: -60px;
+    left: -60px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+}
+
+/* Section headers */
+/* #main-container h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid transparent;
+    border-image: var(--gradient-primary) 1;
+    position: relative;
+}
+
+#main-container h2::before {
+    content: '';
+    width: 4px;
+    height: 24px;
+    background: var(--gradient-primary);
+    border-radius: 2px;
+} */
