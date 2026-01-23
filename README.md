@@ -1,6 +1,6 @@
 # SolverAdaptive
 
-**Versão:** 3.1
+**Versão:** 3.2
 
 Plataforma de aprendizado adaptativo que utiliza Inteligência Artificial para personalizar a experiência educacional de cada aluno.
 
