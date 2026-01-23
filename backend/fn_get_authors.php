@@ -9,7 +9,7 @@ if ($id_program === null) {
 
 // --- Fetch authors ---
 $sql_authors = "
-SELECT 
+    SELECT 
         tb_area.id AS id_area,
         tb_area.caption AS area,
         tb_author.id AS id_author,
@@ -30,13 +30,8 @@ SELECT
         tb_author.name
 ";
 $stmt_authors = $conn->prepare($sql_authors);
-$stmt_authors->bind_param("i", $id_program);
-$stmt_authors->execute();
-$result_authors = $stmt_authors->get_result();
-$authors = array();
-while ($row = $result_authors->fetch_assoc()) {
-    $authors[] = $row;
-}
+$stmt_authors->execute([$id_program]);
+$authors = $stmt_authors->fetchAll();
 
 
 

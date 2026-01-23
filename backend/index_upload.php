@@ -45,8 +45,6 @@ $base64Content = base64_encode($fileContent);
 // --- API parameters for request using base64 ---
 include 'config.php';
 
-$model = "gpt-5.2";
-
 $data = [
     'model' => $model,
     'input' => [

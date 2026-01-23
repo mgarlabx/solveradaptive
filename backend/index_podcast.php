@@ -13,7 +13,7 @@ $id_module = $data['id_module'] ?? 'N/A';
 include 'config.php';
     
 $data = [
-    'model' => "gpt-5.2",
+    'model' => $model,
     'input' => $input,
 ];
 

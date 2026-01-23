@@ -23,11 +23,7 @@ ORDER BY
 ";
 $stmt_programs = $conn->prepare($sql_programs);
 $stmt_programs->execute();
-$result_programs = $stmt_programs->get_result();
-$programs = array();
-while ($row = $result_programs->fetch_assoc()) {
-    $programs[] = $row;
-}
+$programs = $stmt_programs->fetchAll();
 
 
 // --- Encode and Output JSON ---

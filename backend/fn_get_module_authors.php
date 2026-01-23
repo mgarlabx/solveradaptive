@@ -27,13 +27,8 @@ $sql_module_authors = "
 
 ";
 $stmt_module_authors = $conn->prepare($sql_module_authors);
-$stmt_module_authors->bind_param("i", $id_program);
-$stmt_module_authors->execute();
-$result_module_authors = $stmt_module_authors->get_result();
-$module_authors = array();
-while ($row = $result_module_authors->fetch_assoc()) {
-    $module_authors[] = $row;
-}
+$stmt_module_authors->execute([$id_program]);
+$module_authors = $stmt_module_authors->fetchAll();
 
 
 

@@ -27,13 +27,8 @@ $sql_module_glossary = "
         tb_glossary.caption
 ";
 $stmt_module_glossary = $conn->prepare($sql_module_glossary);
-$stmt_module_glossary->bind_param("i", $id_program);
-$stmt_module_glossary->execute();
-$result_module_glossary = $stmt_module_glossary->get_result();
-$module_glossary = array();
-while ($row = $result_module_glossary->fetch_assoc()) {
-    $module_glossary[] = $row;
-}
+$stmt_module_glossary->execute([$id_program]);
+$module_glossary = $stmt_module_glossary->fetchAll();
 
 
 

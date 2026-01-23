@@ -1,6 +1,7 @@
 const Tools = {
     
     bullet(text, format = 'html') {
+        
         let bulletedText;
         try {
             bulletedText = JSON.parse(text);

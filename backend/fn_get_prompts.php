@@ -21,13 +21,8 @@ $sql_prompts = "
         (id_program = ? OR id_program IS NULL)
 ";
 $stmt_prompts = $conn->prepare($sql_prompts);
-$stmt_prompts->bind_param("i", $id_program);
-$stmt_prompts->execute();
-$result_prompts = $stmt_prompts->get_result();
-$prompts = array();
-while ($row = $result_prompts->fetch_assoc()) {
-    $prompts[] = $row;
-}
+$stmt_prompts->execute([$id_program]);
+$prompts = $stmt_prompts->fetchAll();
 
 
 

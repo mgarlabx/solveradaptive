@@ -28,13 +28,8 @@ $sql_units = "
             tb_unit.sort
     ";
 $stmt_units = $conn->prepare($sql_units);
-$stmt_units->bind_param("i", $id_program);
-$stmt_units->execute();
-$result_units = $stmt_units->get_result();
-$units = array();
-while ($row = $result_units->fetch_assoc()) {
-    $units[] = $row;
-}
+$stmt_units->execute([$id_program]);
+$units = $stmt_units->fetchAll();
 
 
 // --- Encode and Output JSON ---

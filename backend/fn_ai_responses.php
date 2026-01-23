@@ -6,12 +6,14 @@
 // ======= MODEL & INPUT (MANDATORY) =============================================================================
 
 // --- Validate model --- the OpenAI model to use
-$model = isset($body['model']) ? $body['model'] : null;
-if (empty($model)) {
-    http_response_code(400);
-    echo json_encode(['error' => 'Inval id Model']);
-    exit;
-}
+// --- Deactivated as model is now set in config.php
+// --- Reactivate if you want to allow model selection via API request
+// $model = isset($body['model']) ? $body['model'] : null;
+// if (empty($model)) {
+//     http_response_code(400);
+//     echo json_encode(['error' => 'Inval id Model']);
+//     exit;
+// }
 
 // --- Validate input --- the prompt or question submitted by the user
 $input = isset($body['input']) ? $body['input'] : null;

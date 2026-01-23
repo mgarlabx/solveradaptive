@@ -31,13 +31,8 @@ $sql_module_deliverables = "
         tb_module_deliverable.sprint
 ";
 $stmt_module_deliverables = $conn->prepare($sql_module_deliverables);
-$stmt_module_deliverables->bind_param("i", $id_program);
-$stmt_module_deliverables->execute();
-$result_module_deliverables = $stmt_module_deliverables->get_result();
-$module_deliverables = array();
-while ($row = $result_module_deliverables->fetch_assoc()) {
-    $module_deliverables[] = $row;
-}
+$stmt_module_deliverables->execute([$id_program]);
+$module_deliverables = $stmt_module_deliverables->fetchAll();
 
 
 

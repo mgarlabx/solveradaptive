@@ -23,13 +23,8 @@ $sql_competency = "
         sort
 ";
 $stmt_competency = $conn->prepare($sql_competency);
-$stmt_competency->bind_param("i", $id_program);
-$stmt_competency->execute();
-$result_competency = $stmt_competency->get_result();
-$competency = array();
-while ($row = $result_competency->fetch_assoc()) {
-    $competency[] = $row;
-}
+$stmt_competency->execute([$id_program]);
+$competency = $stmt_competency->fetchAll();
 
 
 

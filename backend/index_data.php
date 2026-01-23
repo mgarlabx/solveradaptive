@@ -37,15 +37,15 @@ if ($resource === null) {
 // --- Configuration ---
 include 'config.php';
     
-// --- Database Connection ---
-$conn = new mysqli($servername, $username, $password, $dbname);
-if ($conn->connect_error) {
-   http_response_code(500);
-   die(json_encode(array("error" => "Connection failed: " . $conn->connect_error)));
+// --- Database Connection (SQLite) ---
+try {
+    $conn = new PDO("sqlite:" . __DIR__ . "/" . $dbfile);
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $conn->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+} catch (PDOException $e) {
+    http_response_code(500);
+    die(json_encode(array("error" => "Connection failed: " . $e->getMessage())));
 }
-
-// --- Set character set to utf8 ---
-$conn->set_charset("utf8");
 
 // --- Route Request to Resource Handler ---
 if ($resource === 'get_programs') {
@@ -63,10 +63,8 @@ if ($resource === 'get_programs') {
    include 'fn_get_competencies.php';
 } else if ($resource === 'get_deliverables') {
    include 'fn_get_deliverables.php';
-
 } else if ($resource === 'get_modules') {
    include 'fn_get_modules.php';
-
 } else if ($resource === 'get_module_units') {
    include 'fn_get_module_units.php';
 } else if ($resource === 'get_module_authors') {
@@ -85,11 +83,6 @@ if ($resource === 'get_programs') {
    include 'fn_get_prompts.php';
 } else if ($resource === 'get_prompt_segments') {
    include 'fn_get_prompt_segments.php';
-
-   
-// } else if ($resource === 'get_challenges') {
-//    include 'fn_get_challenges.php';
-
 } else if ($resource === 'ai_responses') {
    include 'fn_ai_responses.php';
    
@@ -99,5 +92,5 @@ if ($resource === 'get_programs') {
 }
 
 // --- Cleanup ---
-$conn->close();
+$conn = null; // not strictly necessary, but explicitly close the DB connection
 

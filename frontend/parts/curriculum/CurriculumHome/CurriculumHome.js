@@ -102,31 +102,31 @@ const CurriculumHome = {
                 label: 'Competências', 
                 count: Competencies.list?.length || 0, 
                 icon: Icons.competency,
-                action: "Section.select('competency')"
+                action: "Section.select('curriculum_competency')"
             },
             { 
                 label: 'Unidades', 
                 count: Units.list?.length || 0, 
                 icon: Icons.unit,
-                action: "Section.select('unit')"
+                action: "Section.select('curriculum_unit')"
             },
             { 
                 label: 'Autores', 
                 count: Authors.list?.length || 0, 
                 icon: Icons.author,
-                action: "Section.select('author')"
+                action: "Section.select('curriculum_author')"
             },
             { 
                 label: 'Teorias', 
                 count: Theories.list?.length || 0, 
                 icon: Icons.theory,
-                action: "Section.select('theory')"
+                action: "Section.select('curriculum_theory')"
             },
             { 
                 label: 'Glossário', 
                 count: Glossary.list?.length || 0, 
                 icon: Icons.glossary,
-                action: "Section.select('glossary')"
+                action: "Section.select('curriculum_glossary')"
             }
         ];
 

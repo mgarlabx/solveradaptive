@@ -32,13 +32,8 @@ $sql_students = "
         name
 ";
 $stmt_students = $conn->prepare($sql_students);
-$stmt_students->bind_param("i", $id_program);
-$stmt_students->execute();
-$result_students = $stmt_students->get_result();
-$students = array();
-while ($row = $result_students->fetch_assoc()) {
-    $students[] = $row;
-}
+$stmt_students->execute([$id_program]);
+$students = $stmt_students->fetchAll();
 
 
 

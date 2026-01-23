@@ -28,13 +28,8 @@ $sql_module_units = "
         tb_unit.sort
 ";
 $stmt_module_units = $conn->prepare($sql_module_units);
-$stmt_module_units->bind_param("i", $id_program);
-$stmt_module_units->execute();
-$result_module_units = $stmt_module_units->get_result();
-$module_units = array();
-while ($row = $result_module_units->fetch_assoc()) {
-    $module_units[] = $row;
-}
+$stmt_module_units->execute([$id_program]);
+$module_units = $stmt_module_units->fetchAll();
 
 
 

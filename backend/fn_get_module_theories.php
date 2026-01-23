@@ -27,13 +27,8 @@ $sql_module_theories = "
         tb_theory.caption
 ";
 $stmt_module_theories = $conn->prepare($sql_module_theories);
-$stmt_module_theories->bind_param("i", $id_program);
-$stmt_module_theories->execute();
-$result_module_theories = $stmt_module_theories->get_result();
-$module_theories = array();
-while ($row = $result_module_theories->fetch_assoc()) {
-    $module_theories[] = $row;
-}
+$stmt_module_theories->execute([$id_program]);
+$module_theories = $stmt_module_theories->fetchAll();
 
 
 

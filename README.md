@@ -19,7 +19,8 @@ O SolverAdaptive é uma aplicação web educacional que combina um currículo de
 ```
 app/
 ├── backend/         # API PHP
-│   ├── config.php   # Configurações (DB, API Keys)
+│   ├── config.php   # Configurações (API Keys)
+│   ├── solveradaptive.sqlite3  # Banco de dados SQLite
 │   ├── index_*.php  # Endpoints da API
 │   ├── fn_*.php     # Funções de dados
 │   ├── podcasts/    # Arquivos de áudio gerados
@@ -71,7 +72,7 @@ As tecnologias escolhidas foram pensadas para serem minimalistas, sem necessitar
 ### Backend
 
 - **PHP 8+**
-- **MySQL** - Banco de dados
+- **SQLite 3** - Banco de dados leve e portátil
 - **OpenAI API** - Geração de conteúdo (GPT-5.2)
 
 ## ⚙️ Configuração
@@ -79,7 +80,7 @@ As tecnologias escolhidas foram pensadas para serem minimalistas, sem necessitar
 ### Requisitos
 
 - Servidor web com PHP 8+
-- MySQL 5.7+
+- SQLite 3 (geralmente já incluído no PHP)
 - Chave de API da OpenAI
 
 ### Instalação
@@ -94,14 +95,14 @@ cd solveradaptive/app
 2. Configure o banco de dados em `backend/config.php`:
 
 ```php
-$servername = "seu-servidor";
-$username = "seu-usuario";
-$password = "sua-senha";
-$dbname = "seu-banco";
+// O banco SQLite já está incluído no projeto
+// Localização: backend/solveradaptive.sqlite3
 
 $openai_api_key = "sua-api-key-openai";
 $chatkit_workflow_id = "seu-workflow-id";
 ```
+
+> 💡 **Nota**: O SQLite não requer configuração de servidor, usuário ou senha. O banco de dados é um arquivo único (`solveradaptive.sqlite3`) que já está incluído no projeto.
 
 3. Configure o caminho do backend em `frontend/application/settings/Settings.js`:
 

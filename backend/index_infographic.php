@@ -27,7 +27,7 @@ include 'config.php';
 // --- Gerando a imagem usando a Responses API com a ferramenta image_generation ---
 
 $requestData = [
-    'model' => 'gpt-5.2',
+    'model' => $model,
     'input' => $input,
     'tools' => [
         [

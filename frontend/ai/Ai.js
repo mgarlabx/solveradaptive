@@ -1,12 +1,9 @@
 const Ai = {
 
-    model: "gpt-5.2",
-
     async fetch(input, web_search = 0, schema_type = null, schema_item = null) {
 
         const body = {
             "resource": "ai_responses",
-            "model": this.model,
             "input": input,
             "web_search": web_search,
             "schema_type": schema_type,

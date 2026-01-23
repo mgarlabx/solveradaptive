@@ -26,13 +26,8 @@ $sql_modules = "
         tb_module.sort
 ";
 $stmt_modules = $conn->prepare($sql_modules);
-$stmt_modules->bind_param("i", $id_program);
-$stmt_modules->execute();
-$result_modules = $stmt_modules->get_result();
-$modules = array();
-while ($row = $result_modules->fetch_assoc()) {
-    $modules[] = $row;
-}
+$stmt_modules->execute([$id_program]);
+$modules = $stmt_modules->fetchAll();
 
 
 
